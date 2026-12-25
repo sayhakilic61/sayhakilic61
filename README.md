@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://sayha.cloud"><img src="assets/baslik.svg" width="100%" alt="Sayha Kılıç: bir kart ödemesinin POS'tan bankaya yolculuğu, şüpheli işlem yolda durduruluyor"></a>
+</p>
+
 <h1 align="center">Merhaba, ben Sayha 👋</h1>
 
 <p align="center">
@@ -57,11 +61,21 @@
 
 ---
 
+### 🧩 Günlük hayattan / Everyday tools
+
+Küçük, bağımlılıksız ve veriyi cihazdan çıkarmayan araçlar. / Small, dependency-free tools that keep your data on your device.
+
+| Proje | Hangi derdi çözer | Dene |
+|---|---|---|
+| 🔎 [**abonelik-dedektifi**](https://github.com/sayhakilic61/abonelik-dedektifi) 🆕 | Ekstrendeki unutulmuş abonelikleri, sessiz zamları ve çift çekimleri bulur | [Aç](https://sayhakilic61.github.io/abonelik-dedektifi/) |
+
+---
+
 ### 📌 Öne Çıkan Projeler / Featured
 
 | Proje | Ne yapar | Teknoloji |
 |---|---|---|
-| 🚨 [**nas-anomaly-sentinel**](https://github.com/sayhakilic61/nas-anomaly-sentinel) 🆕 | Fidye yazılımı **erken uyarı** sistemi — NAS'ın 30 günlük normalini öğrenir, şifreleme desenini ilk taramada yakalar, e-posta + Zabbix alarmı | Python · Docker · Zabbix |
+| 🚨 [**nas-anomaly-sentinel**](https://github.com/sayhakilic61/nas-anomaly-sentinel) | Fidye yazılımı **erken uyarı** sistemi — NAS'ın 30 günlük normalini öğrenir, şifreleme desenini ilk taramada yakalar, e-posta + Zabbix alarmı | Python · Docker · Zabbix |
 | 💳 [**iso8583-switch**](https://github.com/sayhakilic61/iso8583-switch) | Protokol seviyesinde doğru **ISO 8583** ödeme switch simülatörü — MTI, bitmap, DE39, canlı mesaj çözümleyici | Python · asyncio |
 | 🧮 [**fraud-detection**](https://github.com/sayhakilic61/fraud-detection) | Gerçek zamanlı **fraud skorlama** — akış üzerinden velocity, imkânsız seyahat, tutar anomalisi, açıklanabilir karar | Redis Streams · FastAPI |
 | 🛡️ [**soc-triage**](https://github.com/sayhakilic61/soc-triage) | **SOC alarm triyaj** motoru — varlık kritikliği + IOC + **MITRE ATT&CK** ile P1–P4 önceliklendirme | Redis Streams · FastAPI |
@@ -70,15 +84,6 @@
 | 💾 [**sayha-backup-engine**](https://github.com/sayhakilic61/sayha-backup-engine-case-study) | Kurumsal **yedekleme & felaket kurtarma** platformu (vaka çalışması) — 6 DB motoru, 3-2-1, idempotent restore | Go · restic · MinIO |
 
 <sub>🔒 Bazı üretim projelerinin kaynağı özeldir; bu depolarda mimari ve mühendislik yaklaşımı sergilenir. / Some production work is proprietary; these repos showcase the architecture and engineering approach.</sub>
-
----
-
-### 📊 GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sayhakilic61&show_icons=true&hide_border=true&hide_rank=true&title_color=0B2E52&icon_color=C79A3B" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayhakilic61&layout=compact&hide_border=true&title_color=0B2E52" />
-</p>
 
 ---
 
