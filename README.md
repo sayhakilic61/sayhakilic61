@@ -67,6 +67,7 @@ Küçük, bağımlılıksız ve veriyi cihazdan çıkarmayan araçlar. / Small, 
 
 | Proje | Hangi derdi çözer | Dene |
 |---|---|---|
+| 🆘 [**sesimi-duyan-var-mi**](https://github.com/sayhakilic61/sesimi-duyan-var-mi) 🆕 | Depremde internetsiz sesli işaret: enkazdaki telefon kodlu düdük çalar, dışarıdaki gürültünün içinden ayıklar | [Aç](https://sayhakilic61.github.io/sesimi-duyan-var-mi/) |
 | 🧾 [**mutabakat-masasi**](https://github.com/sayhakilic61/mutabakat-masasi) 🆕 | Banka hareketleriyle kayıtları eşleştirir, farkın nedenini kuruşu kuruşuna açıklar | [Aç](https://sayhakilic61.github.io/mutabakat-masasi/) |
 | 🔔 [**zil-nobetcisi**](https://github.com/sayhakilic61/zil-nobetcisi) 🆕 | İşitme engelliler için kapı zilini öğrenir; çaldığında ekranı renkle doldurur, telefonu titretir | [Aç](https://sayhakilic61.github.io/zil-nobetcisi/) |
 | 🔎 [**abonelik-dedektifi**](https://github.com/sayhakilic61/abonelik-dedektifi) 🆕 | Ekstrendeki unutulmuş abonelikleri, sessiz zamları ve çift çekimleri bulur | [Aç](https://sayhakilic61.github.io/abonelik-dedektifi/) |
