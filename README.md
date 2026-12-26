@@ -16,6 +16,27 @@
 
 ---
 
+### 🏆 Kupalar / Trophies
+
+<p>
+  <a href="https://github.com/sayhakilic61?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="96" alt="Pull Shark, bronz"></a>
+  <a href="https://github.com/sayhakilic61?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default--dark-32bf331d1328.png" width="96" alt="Quickdraw"></a>
+</p>
+
+**Pull Shark ×2 (bronz)** · **Quickdraw** · [GitHub'daki kayıt](https://github.com/sayhakilic61?tab=achievements)
+
+Testleri şu an geçiyor mu? / Live test status:
+
+[![token-diyeti](https://img.shields.io/github/actions/workflow/status/sayhakilic61/token-diyeti/ci.yml?branch=main&label=token-diyeti)](https://github.com/sayhakilic61/token-diyeti/actions)
+[![gunese-komsu](https://img.shields.io/github/actions/workflow/status/sayhakilic61/gunese-komsu/ci.yml?branch=main&label=gunese-komsu)](https://github.com/sayhakilic61/gunese-komsu/actions)
+[![parasiz-mahalle](https://img.shields.io/github/actions/workflow/status/sayhakilic61/parasiz-mahalle/ci.yml?branch=main&label=parasiz-mahalle)](https://github.com/sayhakilic61/parasiz-mahalle/actions)
+[![sesimi-duyan-var-mi](https://img.shields.io/github/actions/workflow/status/sayhakilic61/sesimi-duyan-var-mi/ci.yml?branch=main&label=sesimi-duyan-var-mi)](https://github.com/sayhakilic61/sesimi-duyan-var-mi/actions)
+[![mutabakat-masasi](https://img.shields.io/github/actions/workflow/status/sayhakilic61/mutabakat-masasi/ci.yml?branch=main&label=mutabakat-masasi)](https://github.com/sayhakilic61/mutabakat-masasi/actions)
+[![zil-nobetcisi](https://img.shields.io/github/actions/workflow/status/sayhakilic61/zil-nobetcisi/ci.yml?branch=main&label=zil-nobetcisi)](https://github.com/sayhakilic61/zil-nobetcisi/actions)
+[![abonelik-dedektifi](https://img.shields.io/github/actions/workflow/status/sayhakilic61/abonelik-dedektifi/ci.yml?branch=main&label=abonelik-dedektifi)](https://github.com/sayhakilic61/abonelik-dedektifi/actions)
+
+---
+
 ### 🧭 Kısaca / About
 
 🏦 Banka ödeme sistemleri tarafında **middleware ve DevOps** mühendisiyim; ISO 8583, kart switch'leri, EFT/FAST ve fraud dünyasında çalışıyorum.
@@ -67,10 +88,13 @@ Küçük, bağımlılıksız ve veriyi cihazdan çıkarmayan araçlar. / Small, 
 
 | Proje | Hangi derdi çözer | Dene |
 |---|---|---|
-| 🆘 [**sesimi-duyan-var-mi**](https://github.com/sayhakilic61/sesimi-duyan-var-mi) 🆕 | Depremde internetsiz sesli işaret: enkazdaki telefon kodlu düdük çalar, dışarıdaki gürültünün içinden ayıklar | [Aç](https://sayhakilic61.github.io/sesimi-duyan-var-mi/) |
-| 🧾 [**mutabakat-masasi**](https://github.com/sayhakilic61/mutabakat-masasi) 🆕 | Banka hareketleriyle kayıtları eşleştirir, farkın nedenini kuruşu kuruşuna açıklar | [Aç](https://sayhakilic61.github.io/mutabakat-masasi/) |
-| 🔔 [**zil-nobetcisi**](https://github.com/sayhakilic61/zil-nobetcisi) 🆕 | İşitme engelliler için kapı zilini öğrenir; çaldığında ekranı renkle doldurur, telefonu titretir | [Aç](https://sayhakilic61.github.io/zil-nobetcisi/) |
-| 🔎 [**abonelik-dedektifi**](https://github.com/sayhakilic61/abonelik-dedektifi) 🆕 | Ekstrendeki unutulmuş abonelikleri, sessiz zamları ve çift çekimleri bulur | [Aç](https://sayhakilic61.github.io/abonelik-dedektifi/) |
+| ✂️ [**token-diyeti**](https://github.com/sayhakilic61/token-diyeti) 🆕 | Yapay zekâya aynı bilgiyi daha az token ile gönderir, her sağlayıcıyla çalışır | [Aç](https://sayhakilic61.github.io/token-diyeti/) |
+| ☀️ [**gunese-komsu**](https://github.com/sayhakilic61/gunese-komsu) 🆕 | Elektriğini paylaşan bir mahalleyi bir yıl yaşatır; üç günlük kesintide farkı gösterir | [Aç](https://sayhakilic61.github.io/gunese-komsu/) |
+| 🤝 [**parasiz-mahalle**](https://github.com/sayhakilic61/parasiz-mahalle) 🆕 | Komşular arasında kimsenin para ödemediği yardım çemberlerini bulur | [Aç](https://sayhakilic61.github.io/parasiz-mahalle/) |
+| 🆘 [**sesimi-duyan-var-mi**](https://github.com/sayhakilic61/sesimi-duyan-var-mi) | Depremde internetsiz sesli işaret: enkazdaki telefon kodlu düdük çalar, dışarıdaki gürültünün içinden ayıklar | [Aç](https://sayhakilic61.github.io/sesimi-duyan-var-mi/) |
+| 🧾 [**mutabakat-masasi**](https://github.com/sayhakilic61/mutabakat-masasi) | Banka hareketleriyle kayıtları eşleştirir, farkın nedenini kuruşu kuruşuna açıklar | [Aç](https://sayhakilic61.github.io/mutabakat-masasi/) |
+| 🔔 [**zil-nobetcisi**](https://github.com/sayhakilic61/zil-nobetcisi) | İşitme engelliler için kapı zilini öğrenir; çaldığında ekranı renkle doldurur, telefonu titretir | [Aç](https://sayhakilic61.github.io/zil-nobetcisi/) |
+| 🔎 [**abonelik-dedektifi**](https://github.com/sayhakilic61/abonelik-dedektifi) | Ekstrendeki unutulmuş abonelikleri, sessiz zamları ve çift çekimleri bulur | [Aç](https://sayhakilic61.github.io/abonelik-dedektifi/) |
 
 ---
 
