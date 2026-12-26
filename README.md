@@ -27,6 +27,7 @@
 
 Testleri şu an geçiyor mu? / Live test status:
 
+[![veri-tahliyesi](https://img.shields.io/github/actions/workflow/status/sayhakilic61/veri-tahliyesi/ci.yml?branch=main&label=veri-tahliyesi)](https://github.com/sayhakilic61/veri-tahliyesi/actions)
 [![token-diyeti](https://img.shields.io/github/actions/workflow/status/sayhakilic61/token-diyeti/ci.yml?branch=main&label=token-diyeti)](https://github.com/sayhakilic61/token-diyeti/actions)
 [![gunese-komsu](https://img.shields.io/github/actions/workflow/status/sayhakilic61/gunese-komsu/ci.yml?branch=main&label=gunese-komsu)](https://github.com/sayhakilic61/gunese-komsu/actions)
 [![parasiz-mahalle](https://img.shields.io/github/actions/workflow/status/sayhakilic61/parasiz-mahalle/ci.yml?branch=main&label=parasiz-mahalle)](https://github.com/sayhakilic61/parasiz-mahalle/actions)
@@ -88,6 +89,7 @@ Küçük, bağımlılıksız ve veriyi cihazdan çıkarmayan araçlar. / Small, 
 
 | Proje | Hangi derdi çözer | Dene |
 |---|---|---|
+| 🔥 [**veri-tahliyesi**](https://github.com/sayhakilic61/veri-tahliyesi) 🆕 | Yangın ya da depremde en önemli hizmetleri İstanbul'dan Ankara'ya kendiliğinden taşır ve açar | [Aç](https://sayhakilic61.github.io/veri-tahliyesi/) |
 | ✂️ [**token-diyeti**](https://github.com/sayhakilic61/token-diyeti) 🆕 | Yapay zekâya aynı bilgiyi daha az token ile gönderir, her sağlayıcıyla çalışır | [Aç](https://sayhakilic61.github.io/token-diyeti/) |
 | ☀️ [**gunese-komsu**](https://github.com/sayhakilic61/gunese-komsu) 🆕 | Elektriğini paylaşan bir mahalleyi bir yıl yaşatır; üç günlük kesintide farkı gösterir | [Aç](https://sayhakilic61.github.io/gunese-komsu/) |
 | 🤝 [**parasiz-mahalle**](https://github.com/sayhakilic61/parasiz-mahalle) 🆕 | Komşular arasında kimsenin para ödemediği yardım çemberlerini bulur | [Aç](https://sayhakilic61.github.io/parasiz-mahalle/) |
