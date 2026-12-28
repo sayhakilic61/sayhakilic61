@@ -27,6 +27,9 @@
 
 Testleri şu an geçiyor mu? / Live test status:
 
+[![tek-kasa](https://img.shields.io/github/actions/workflow/status/sayhakilic61/tek-kasa/ci.yml?branch=main&label=tek-kasa)](https://github.com/sayhakilic61/tek-kasa/actions)
+[![tek-tus-yeter](https://img.shields.io/github/actions/workflow/status/sayhakilic61/tek-tus-yeter/ci.yml?branch=main&label=tek-tus-yeter)](https://github.com/sayhakilic61/tek-tus-yeter/actions)
+[![nobet-terazisi](https://img.shields.io/github/actions/workflow/status/sayhakilic61/nobet-terazisi/ci.yml?branch=main&label=nobet-terazisi)](https://github.com/sayhakilic61/nobet-terazisi/actions)
 [![veri-tahliyesi](https://img.shields.io/github/actions/workflow/status/sayhakilic61/veri-tahliyesi/ci.yml?branch=main&label=veri-tahliyesi)](https://github.com/sayhakilic61/veri-tahliyesi/actions)
 [![token-diyeti](https://img.shields.io/github/actions/workflow/status/sayhakilic61/token-diyeti/ci.yml?branch=main&label=token-diyeti)](https://github.com/sayhakilic61/token-diyeti/actions)
 [![gunese-komsu](https://img.shields.io/github/actions/workflow/status/sayhakilic61/gunese-komsu/ci.yml?branch=main&label=gunese-komsu)](https://github.com/sayhakilic61/gunese-komsu/actions)
@@ -89,10 +92,13 @@ Küçük, bağımlılıksız ve veriyi cihazdan çıkarmayan araçlar. / Small, 
 
 | Proje | Hangi derdi çözer | Dene |
 |---|---|---|
-| 🔥 [**veri-tahliyesi**](https://github.com/sayhakilic61/veri-tahliyesi) 🆕 | Yangın ya da depremde en önemli hizmetleri İstanbul'dan Ankara'ya kendiliğinden taşır ve açar | [Aç](https://sayhakilic61.github.io/veri-tahliyesi/) |
-| ✂️ [**token-diyeti**](https://github.com/sayhakilic61/token-diyeti) 🆕 | Yapay zekâya aynı bilgiyi daha az token ile gönderir, her sağlayıcıyla çalışır | [Aç](https://sayhakilic61.github.io/token-diyeti/) |
-| ☀️ [**gunese-komsu**](https://github.com/sayhakilic61/gunese-komsu) 🆕 | Elektriğini paylaşan bir mahalleyi bir yıl yaşatır; üç günlük kesintide farkı gösterir | [Aç](https://sayhakilic61.github.io/gunese-komsu/) |
-| 🤝 [**parasiz-mahalle**](https://github.com/sayhakilic61/parasiz-mahalle) 🆕 | Komşular arasında kimsenin para ödemediği yardım çemberlerini bulur | [Aç](https://sayhakilic61.github.io/parasiz-mahalle/) |
+| 🏷️ [**tek-kasa**](https://github.com/sayhakilic61/tek-kasa) 🆕 | Pazaryeri satıcısı için: sipariş, fatura taslağı, iade, KDV ve her 100 liradan sana kalan | [Aç](https://sayhakilic61.github.io/tek-kasa/) |
+| 🗣️ [**tek-tus-yeter**](https://github.com/sayhakilic61/tek-tus-yeter) 🆕 | Konuşamayan, tek bir hareketi kalan kişi için: ışık gezer, tek dokunuşla cümle kurar, telefon söyler | [Aç](https://sayhakilic61.github.io/tek-tus-yeter/) |
+| ⚖️ [**nobet-terazisi**](https://github.com/sayhakilic61/nobet-terazisi) 🆕 | Bayram nöbeti hep aynı kişiye kalmasın: adil çizelge kurar, olmuyorsa nedenini söyler | [Aç](https://sayhakilic61.github.io/nobet-terazisi/) |
+| 🔥 [**veri-tahliyesi**](https://github.com/sayhakilic61/veri-tahliyesi) | Yangın ya da depremde en önemli hizmetleri İstanbul'dan Ankara'ya kendiliğinden taşır ve açar | [Aç](https://sayhakilic61.github.io/veri-tahliyesi/) |
+| ✂️ [**token-diyeti**](https://github.com/sayhakilic61/token-diyeti) | Yapay zekâya aynı bilgiyi daha az token ile gönderir, her sağlayıcıyla çalışır | [Aç](https://sayhakilic61.github.io/token-diyeti/) |
+| ☀️ [**gunese-komsu**](https://github.com/sayhakilic61/gunese-komsu) | Elektriğini paylaşan bir mahalleyi bir yıl yaşatır; üç günlük kesintide farkı gösterir | [Aç](https://sayhakilic61.github.io/gunese-komsu/) |
+| 🤝 [**parasiz-mahalle**](https://github.com/sayhakilic61/parasiz-mahalle) | Komşular arasında kimsenin para ödemediği yardım çemberlerini bulur | [Aç](https://sayhakilic61.github.io/parasiz-mahalle/) |
 | 🆘 [**sesimi-duyan-var-mi**](https://github.com/sayhakilic61/sesimi-duyan-var-mi) | Depremde internetsiz sesli işaret: enkazdaki telefon kodlu düdük çalar, dışarıdaki gürültünün içinden ayıklar | [Aç](https://sayhakilic61.github.io/sesimi-duyan-var-mi/) |
 | 🧾 [**mutabakat-masasi**](https://github.com/sayhakilic61/mutabakat-masasi) | Banka hareketleriyle kayıtları eşleştirir, farkın nedenini kuruşu kuruşuna açıklar | [Aç](https://sayhakilic61.github.io/mutabakat-masasi/) |
 | 🔔 [**zil-nobetcisi**](https://github.com/sayhakilic61/zil-nobetcisi) | İşitme engelliler için kapı zilini öğrenir; çaldığında ekranı renkle doldurur, telefonu titretir | [Aç](https://sayhakilic61.github.io/zil-nobetcisi/) |
