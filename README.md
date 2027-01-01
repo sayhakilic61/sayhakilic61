@@ -19,14 +19,18 @@
 ### 🏆 Kupalar / Trophies
 
 <p>
+  <a href="https://github.com/sayhakilic61?tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-bronze-797214f41e7e.png" width="96" alt="Pair Extraordinaire, bronz"></a>
   <a href="https://github.com/sayhakilic61?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="96" alt="Pull Shark, bronz"></a>
   <a href="https://github.com/sayhakilic61?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default--dark-32bf331d1328.png" width="96" alt="Quickdraw"></a>
 </p>
 
-**Pull Shark ×2 (bronz)** · **Quickdraw** · [GitHub'daki kayıt](https://github.com/sayhakilic61?tab=achievements)
+**Pair Extraordinaire ×2 (bronz)** · **Pull Shark ×2 (bronz)** · **Quickdraw** · [GitHub'daki kayıt](https://github.com/sayhakilic61?tab=achievements)
 
 Testleri şu an geçiyor mu? / Live test status:
 
+[![nerede-bulusuruz](https://img.shields.io/github/actions/workflow/status/sayhakilic61/nerede-bulusuruz/ci.yml?branch=main&label=nerede-bulusuruz)](https://github.com/sayhakilic61/nerede-bulusuruz/actions)
+[![maas-gunu](https://img.shields.io/github/actions/workflow/status/sayhakilic61/maas-gunu/ci.yml?branch=main&label=maas-gunu)](https://github.com/sayhakilic61/maas-gunu/actions)
+[![bir-rampa-yeter-mi](https://img.shields.io/github/actions/workflow/status/sayhakilic61/bir-rampa-yeter-mi/ci.yml?branch=main&label=bir-rampa-yeter-mi)](https://github.com/sayhakilic61/bir-rampa-yeter-mi/actions)
 [![tek-kasa](https://img.shields.io/github/actions/workflow/status/sayhakilic61/tek-kasa/ci.yml?branch=main&label=tek-kasa)](https://github.com/sayhakilic61/tek-kasa/actions)
 [![tek-tus-yeter](https://img.shields.io/github/actions/workflow/status/sayhakilic61/tek-tus-yeter/ci.yml?branch=main&label=tek-tus-yeter)](https://github.com/sayhakilic61/tek-tus-yeter/actions)
 [![nobet-terazisi](https://img.shields.io/github/actions/workflow/status/sayhakilic61/nobet-terazisi/ci.yml?branch=main&label=nobet-terazisi)](https://github.com/sayhakilic61/nobet-terazisi/actions)
@@ -92,9 +96,12 @@ Küçük, bağımlılıksız ve veriyi cihazdan çıkarmayan araçlar. / Small, 
 
 | Proje | Hangi derdi çözer | Dene |
 |---|---|---|
-| 🏷️ [**tek-kasa**](https://github.com/sayhakilic61/tek-kasa) 🆕 | Pazaryeri satıcısı için: sipariş, fatura taslağı, iade, KDV ve her 100 liradan sana kalan | [Aç](https://sayhakilic61.github.io/tek-kasa/) |
-| 🗣️ [**tek-tus-yeter**](https://github.com/sayhakilic61/tek-tus-yeter) 🆕 | Konuşamayan, tek bir hareketi kalan kişi için: ışık gezer, tek dokunuşla cümle kurar, telefon söyler | [Aç](https://sayhakilic61.github.io/tek-tus-yeter/) |
-| ⚖️ [**nobet-terazisi**](https://github.com/sayhakilic61/nobet-terazisi) 🆕 | Bayram nöbeti hep aynı kişiye kalmasın: adil çizelge kurar, olmuyorsa nedenini söyler | [Aç](https://sayhakilic61.github.io/nobet-terazisi/) |
+| 📍 [**nerede-bulusuruz**](https://github.com/sayhakilic61/nerede-bulusuruz) 🆕 | Depremde telefonlar susarsa kim kimi alır, aile nerede buluşur? Köprüyü kapatıp dener, cep kartı yazar | [Aç](https://sayhakilic61.github.io/nerede-bulusuruz/) |
+| 📅 [**maas-gunu**](https://github.com/sayhakilic61/maas-gunu) 🆕 | Geç ödeyen müşterilerle maaş günü kasada para olacak mı? İhtimali ve neyi erteleyeceğini söyler | [Aç](https://sayhakilic61.github.io/maas-gunu/) |
+| ♿ [**bir-rampa-yeter-mi**](https://github.com/sayhakilic61/bir-rampa-yeter-mi) 🆕 | Hangi kaldırım onarımları birlikte yapılırsa tekerlekli sandalyedeki birine en çok yol açılır | [Aç](https://sayhakilic61.github.io/bir-rampa-yeter-mi/) |
+| 🏷️ [**tek-kasa**](https://github.com/sayhakilic61/tek-kasa) | Pazaryeri satıcısı için: sipariş, fatura taslağı, iade, KDV ve her 100 liradan sana kalan | [Aç](https://sayhakilic61.github.io/tek-kasa/) |
+| 🗣️ [**tek-tus-yeter**](https://github.com/sayhakilic61/tek-tus-yeter) | Konuşamayan, tek bir hareketi kalan kişi için: ışık gezer, tek dokunuşla cümle kurar, telefon söyler | [Aç](https://sayhakilic61.github.io/tek-tus-yeter/) |
+| ⚖️ [**nobet-terazisi**](https://github.com/sayhakilic61/nobet-terazisi) | Bayram nöbeti hep aynı kişiye kalmasın: adil çizelge kurar, olmuyorsa nedenini söyler | [Aç](https://sayhakilic61.github.io/nobet-terazisi/) |
 | 🔥 [**veri-tahliyesi**](https://github.com/sayhakilic61/veri-tahliyesi) | Yangın ya da depremde en önemli hizmetleri İstanbul'dan Ankara'ya kendiliğinden taşır ve açar | [Aç](https://sayhakilic61.github.io/veri-tahliyesi/) |
 | ✂️ [**token-diyeti**](https://github.com/sayhakilic61/token-diyeti) | Yapay zekâya aynı bilgiyi daha az token ile gönderir, her sağlayıcıyla çalışır | [Aç](https://sayhakilic61.github.io/token-diyeti/) |
 | ☀️ [**gunese-komsu**](https://github.com/sayhakilic61/gunese-komsu) | Elektriğini paylaşan bir mahalleyi bir yıl yaşatır; üç günlük kesintide farkı gösterir | [Aç](https://sayhakilic61.github.io/gunese-komsu/) |
